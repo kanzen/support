@@ -1,0 +1,36 @@
+title: "[registry] lifecycle proposal"
+labels: [registry]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for proposing a lifecycle for the **kanzen** registry! Keep this lightweight—if we proceed, we'll ask for full details later in this thread.
+
+  - type: input
+    id: name
+    attributes:
+      label: Lifecycle name
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary (max 150 chars)
+      description: Brief summary of the lifecycle.
+    validations:
+      required: true
+
+  - type: input
+    id: repo_url
+    attributes:
+      label: GitHub repository URL
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Additional details (optional)
+      description: Anything else you'd like to share.
