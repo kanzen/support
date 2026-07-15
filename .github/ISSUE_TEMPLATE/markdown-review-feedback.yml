@@ -1,0 +1,21 @@
+name: Markdown Review feedback
+description: Feedback on the Markdown Review (markdown-review.kanzen.sh)
+labels: [markdown-review]
+body:
+  - type: textarea
+    id: feedback
+    attributes:
+      label: What happened / what would you like?
+      description: Describe the bug, idea, or feedback.
+    validations:
+      required: true
+  - type: input
+    id: pr-url
+    attributes:
+      label: PR URL
+      description: The GitHub pull request you were reviewing, if relevant.
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, browser, version, etc.
